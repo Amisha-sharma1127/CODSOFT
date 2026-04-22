@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+
+<style>
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+
+}
+
+body{
+  background:#f8fafc;
+}
+
+header{
+  background:#111;
+  padding:20px 50px;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  position:relative;
+}
+
+nav a::after{
+  content:'';
+  position:absolute;
+  width:0;
+  height:2px;
+  background:#ff5722;
+  left:0;
+  bottom:-5px;
+  transition:0.3s;
+}
+
+nav a:hover::after{
+  width:100%;
+}
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:60px 50px;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  color:white;
+  border-radius:0 0 25px 25px;
+}
+
+.hero img{
+  width:300px;
+}
+
+.hero button{
+  padding:10px 20px;
+  border:none;
+  background:#ff5722;
+  color:white;
+  cursor:pointer;
+  border-radius:20px;
+  margin-top:20px;
+  transition:0.3s;
+}
+
+.hero button:hover{
+  color:#ff5722;
+  background:white;
+  transform:scale(1.05);
+}
+
+section{
+  padding:50px;
+  margin:20px;
+  background:white;
+  border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.about{
+  display:flex;
+  align-items:center;
+}
+
+
+
+.about img{
+  width:200px; 
+  margin-right:40px;
+}
+
+.badge{
+  display:inline-block;
+  padding:5px 10px;
+  background:#ff5722;
+  color:white;
+  border-radius:20px;
+  font-size:12px;
+  margin:5px;
+  transition:0.3s;
+}
+
+.badge:hover{
+  background:#333;
+  transform:scale(1.1);
+}
+
+
+.skill-bar{
+  height:8px;
+  background:#ddd;
+  border-radius:5px;
+  margin-bottom:15px;
+}
+
+.skill-fill{
+  height:100%;
+  background:linear-gradient(90deg,#ff5722,#ff9800);
+  border-radius:5px;
+}
+
+.timeline-item{
+  margin-bottom:20px;
+  padding:15px;
+  border-left:4px solid #ff5722;
+  background:#fafafa;
+  border-radius:10px;
+}
+
+.project-grid{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.project-card{
+  width:30%;
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+  cursor:pointer;
+}
+
+.project-card:hover{
+  transform:translateY(-10px) scale(1.03);
+}
+
+.project-thumb{
+  height:120px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:40px;
+  color:white;
+}
+
+.p1{background:linear-gradient(135deg,#6a11cb,#2575fc);}
+.p2{background:linear-gradient(135deg,#ff6a00,#ee0979);}
+.p3{background:linear-gradient(135deg,#00c9ff,#92fe9d);}
+
+.project-info{
+  padding:15px;
+}
+
+.tag{
+  background:#eee;
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+
+.contact{
+  text-align:center;
+}
+
+
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <div>Online Portfolio</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+
+
+<section class="hero" id="home">
+  <div>
+    <h1>AMISHA SHARMA</h1>
+    <p>Web Developer</p>
+    <button>Hire Me</button>
+  </div>
+  <img src="img1.jpg">
+</section>
+
+<section class="about" id="about">
+  <img src="img2.jpg">
+  <div>
+    <h2>About Me</h2>
+    <p>Passionate web developer creating and learning new technologies.</p>
+
+    <span class="badge">HTML</span>
+    <span class="badge">CSS</span>
+    <span class="badge">JavaScript</span>
+    <span class="badge">React</span>
+  </div>
+</section>
+
+
+<section id="skills">
+  <h2>My Skills</h2>
+
+  <h4>HTML</h4>
+  <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+
+  <h4>CSS</h4>
+  <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+
+  <h4>JavaScript</h4>
+  <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+
+  <h4>React</h4>
+  <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+</section>
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="timeline-item">
+    <h3>Fresher Web Development</h3>
+    <p>Learning web development</p>
+  </div>
+
+  <div class="timeline-item">
+    <h3>Academic Projects</h3>
+    <p>Built portfolio and apps</p>
+  </div>
+</section>
+
+
+
+
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <div class="project-thumb p1">P1</div>
+      <div class="project-info">
+        <h4>Portfolio</h4>
+        <p>Responsive portfolio website</p>
+        <span class="tag">HTML</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb p2">P2</div>
+      <div class="project-info">
+        <h4>Weather App</h4>
+        <p>API based weather app</p>
+        <span class="tag">JS</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb p3">P3</div>
+      <div class="project-info">
+        <h4>To-Do App</h4>
+        <p>Task manager</p>
+        <span class="tag">React</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>Email: amishasharma@gmailk.com</p>
+</section>
+
+<footer>
+  © 2024 Amisha Sharma
+</footer>
+
+</body>
+</html>
